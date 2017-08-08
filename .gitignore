@@ -2,3 +2,5 @@
 .orig
 html/
 deploy.sh
+config.bat
+node_modules
